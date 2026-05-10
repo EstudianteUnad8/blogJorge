@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colombia Travel Bucket List - Cartagena</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero{
+    background:rgba(0,0,0,0.5);
+    padding:40px;
+    border-radius:20px;
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.student{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:bold;
+    color:#ffd166;
+}
+
+nav{
+    background:#0d3b66;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li{
+    margin:10px 20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd166;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#0d3b66;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    color:#0d3b66;
+    margin-bottom:15px;
+}
+
+.vocabulary{
+    background:#e9f5ff;
+    padding:15px;
+    border-left:5px solid #0d3b66;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.travel-experience{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tips{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.tip{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.tip h4{
+    color:#0d3b66;
+    margin-bottom:15px;
+}
+
+footer{
+    background:#0d3b66;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+button{
+    margin-top:25px;
+    padding:15px 25px;
+    border:none;
+    background:#ffd166;
+    color:#333;
+    font-size:16px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ffb703;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.section-title{
+    font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Cartagena Travel Bucket List</h1>
+        <p>
+            Discover one of the most colorful and beautiful cities in Colombia.
+            Beaches, history, culture, music, and unforgettable sunsets.
+        </p>
+
+        <div class="student">
+            Student: Jorge Humberto Alonso Rodriguez
+        </div>
+
+        <button onclick="showMessage()">Why Visit Cartagena?</button>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#places">Where To Go</a></li>
+        <li><a href="#activities">What To Do</a></li>
+        <li><a href="#tips">Travel Tips</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+
+    <h2 class="section-title">My Travel Experience</h2>
+
+    <div class="travel-experience">
+
+        <div class="vocabulary">
+            <strong>Vocabulary:</strong>
+            Cartagena, beaches, culture, Caribbean Sea, colonial streets,
+            sunsets, music, history.
+        </div>
+
+        <p>
+            Last summer, I traveled to Cartagena with some friends and we had an amazing experience.
+            We stayed in a small hotel near the historic center and every day we went out to explore the city.
+            I used to see Cartagena only in pictures, but the real place was much more beautiful.
+            We looked around the colorful streets, tried local food, and listened to live music at night.
+        </p>
+
+        <br>
+
+        <p>
+            One afternoon, we went down to the beach and relaxed near the sea.
+            At night, we hung out near the city walls and watched the sunset.
+            Cartagena should definitely be on your bucket list because it has history,
+            delicious food, beautiful beaches, and friendly people.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="places">
+
+    <h2 class="section-title">Where To Go</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+
+                <div class="vocabulary">
+                    <strong>Vocabulary:</strong>
+                    Clock Tower, tourists, cafés, local markets.
+                </div>
+
+                <h3>Clock Tower</h3>
+
+                <p>
+                    You must visit the Clock Tower because it is one of the most famous places in Cartagena.
+                    Tourists can walk around the area and take beautiful pictures.
+                    You could also check out nearby cafés and local markets.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1587502537104-2a1c9d5be98f?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+
+                <div class="vocabulary">
+                    <strong>Vocabulary:</strong>
+                    Fortress, tunnels, history, sea view.
+                </div>
+
+                <h3>Castillo San Felipe</h3>
+
+                <p>
+                    Visitors have to climb up Castillo San Felipe to enjoy an incredible view of the city.
+                    If you go there early in the morning, you will avoid the strong heat.
+                    You can look around the tunnels and learn about Cartagena’s history.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="activities">
+
+    <h2 class="section-title">What To Do</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+
+                <div class="vocabulary">
+                    <strong>Vocabulary:</strong>
+                    Boat tours, islands, beaches, water.
+                </div>
+
+                <h3>Boat Tour</h3>
+
+                <p>
+                    You should take a boat tour to the Rosario Islands.
+                    If you visit the islands during summer, you will enjoy crystal-clear water and sunny weather.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1559847844-d721426d6edc?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+
+                <div class="vocabulary">
+                    <strong>Vocabulary:</strong>
+                    Seafood, restaurants, traditional food.
+                </div>
+
+                <h3>Try Local Food</h3>
+
+                <p>
+                    Tourists must try local seafood because Cartagena has delicious traditional dishes.
+                    If you eat at local restaurants, you might discover amazing flavors.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+
+                <div class="vocabulary">
+                    <strong>Vocabulary:</strong>
+                    Salsa, music, nightlife, dancing.
+                </div>
+
+                <h3>Dance Salsa</h3>
+
+                <p>
+                    You could dance salsa at night in the historic center.
+                    If you like music and culture, you will have a great time there.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="card-content">
+
+                <div class="vocabulary">
+                    <strong>Vocabulary:</strong>
+                    Souvenirs, crafts, local artisans.
+                </div>
+
+                <h3>Buy Souvenirs</h3>
+
+                <p>
+                    Visitors should buy handmade souvenirs to support local artisans.
+                    If you go shopping early, you will find better prices and fewer crowds.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="tips">
+
+    <h2 class="section-title">Travel Tips</h2>
+
+    <div class="tips">
+
+        <div class="tip">
+            <h4>Use Sunscreen</h4>
+            <p>
+                You must use sunscreen because Cartagena is very hot during the day.
+            </p>
+        </div>
+
+        <div class="tip">
+            <h4>Stay Hydrated</h4>
+            <p>
+                Tourists should drink plenty of water to stay hydrated.
+            </p>
+        </div>
+
+        <div class="tip">
+            <h4>Book Hotels Early</h4>
+            <p>
+                You have to reserve hotels in advance during vacation season.
+            </p>
+        </div>
+
+        <div class="tip">
+            <h4>Safe Transportation</h4>
+            <p>
+                You could use taxis or transportation apps to move around safely.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>Colombia Travel Bucket List</h3>
+
+    <p>
+        Designed by Jorge Humberto Alonso Rodriguez - English B1 UNAD 2026
+    </p>
+
+</footer>
+
+<script>
+
+function showMessage(){
+
+    alert("Cartagena is a perfect destination if you love beaches, history, culture, and amazing food!");
+
+}
+
+</script>
+
+</body>
+</html>
